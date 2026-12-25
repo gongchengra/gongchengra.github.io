@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>龚成（Cheng Gong / Alan）- 简历</title>
+  <style>
+    :root {
+      --primary: #1a2b49;
+      --accent: #2563eb;
+      --text: #1f2937;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+      --bg-subtle: #f8fafc;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: var(--text);
+      line-height: 1.5;
+      background-color: #f1f5f9;
+      font-size: 13.5px;
+    }
+
+    .page {
+      max-width: 210mm;
+      margin: 24px auto;
+      background: #ffffff;
+      padding: 16mm 18mm;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    /* Header */
+    header {
+      border-bottom: 2px solid var(--primary);
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+    }
+
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--primary);
+      letter-spacing: -0.3px;
+    }
+
+    .title {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .contact-bar {
+      margin-top: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 16px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .contact-bar a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .contact-bar a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--primary);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 4px;
+      margin-bottom: 9px;
+    }
+
+    p {
+      margin-bottom: 6px;
+    }
+
+    /* Skills Grid */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 155px 1fr;
+      gap: 5px 12px;
+      font-size: 12.8px;
+    }
+
+    .skill-label {
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    /* Experience & Education Items */
+    .item {
+      margin-bottom: 12px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .item:last-child {
+      margin-bottom: 0;
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .item-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .item-role {
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    .item-date {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .item-subtitle {
+      font-size: 12px;
+      font-style: italic;
+      color: var(--muted);
+      margin-top: 1px;
+      margin-bottom: 3px;
+    }
+
+    ul {
+      padding-left: 18px;
+      margin-top: 4px;
+    }
+
+    li {
+      margin-bottom: 3px;
+      font-size: 12.8px;
+    }
+
+    .compact-desc {
+      font-size: 12.8px;
+      color: var(--text);
+      margin-top: 2px;
+    }
+
+    /* Two-column footer info */
+    .meta-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px 20px;
+      font-size: 12.6px;
+    }
+
+    .meta-grid strong {
+      color: var(--primary);
+    }
+
+    /* Print button for convenience */
+    .print-bar {
+      max-width: 210mm;
+      margin: 16px auto 0;
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .btn-print {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .btn-print:hover {
+      background: var(--accent);
+    }
+
+    /* Print Styles */
+    @page {
+      size: A4;
+      margin: 14mm 16mm;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        font-size: 12.8px;
+      }
+
+      .print-bar {
+        display: none;
+      }
+
+      .page {
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+
+      a {
+        color: var(--muted) !important;
+        text-decoration: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="print-bar">
+    <button class="btn-print" onclick="window.print()">导出 / 打印为 PDF</button>
+  </div>
+
+  <main class="page">
+    <header>
+      <div class="header-top">
+        <h1>龚成（Cheng Gong / Alan）</h1>
+        <span class="title">云基础设施与 DevOps 工程师</span>
+      </div>
+      <div class="contact-bar">
+        <span>邮箱：gongcheng_ph [at] hotmail [dot] com</span>
+        <span>GitHub：<a href="https://github.com/gongchengra" target="_blank">github.com/gongchengra</a></span>
+        <span>个人网站：<a href="https://laogongshuo.com" target="_blank">laogongshuo.com</a></span>
+        <span>求职地点：新加坡优先，也考虑上海</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>个人简介</h2>
+      <p>
+        云基础设施与 DevOps 工程师，拥有电商平台基础设施建设、迁移和生产运维经验。独立负责支持 14 个电商网站的全部 IT 基础设施。
+      </p>
+      <p>
+        2025 年 9 月独立负责从 AWS 到阿里云的基础设施迁移，涉及 10 台 ECS 服务器，实现多可用区部署，并将年度云基础设施费用从约 10 万元降低至约 6 万元。同时具备 PHP 后端开发、Magento 平台工程、系统集成和数据库管理经验。
+      </p>
+    </section>
+
+    <section>
+      <h2>核心技术能力</h2>
+      <div class="skills-grid">
+        <div class="skill-label">云基础设施</div>
+        <div>AWS EC2、ELB、RDS、ElastiCache、IAM、VPC、Security Groups；阿里云 ECS、SLB、RDS、Redis、OSS、CDN、DNS</div>
+
+        <div class="skill-label">DevOps 与系统</div>
+        <div>Linux、Nginx、PHP-FPM、阿里云云效、CI/CD、Git、Bash、应用部署、监控、备份与恢复</div>
+
+        <div class="skill-label">电商与后端</div>
+        <div>Magento 1.x / 2、PHP、MySQL、Redis、REST API、ERP 及第三方系统集成</div>
+
+        <div class="skill-label">企业 IT</div>
+        <div>Microsoft 365、公司邮箱、办公网络、用户账号及终端设备管理</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>工作经历</h2>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">怡客美舍家居商贸（上海）有限公司 — <span class="item-role">云基础设施与 DevOps 工程师</span></div>
+          <div class="item-date">2020 年 9 月至今</div>
+        </div>
+        <div class="item-subtitle">此前于 2018 年 6 月至 2020 年 8 月以兼职形式参与公司项目</div>
+        <ul>
+          <li>独立负责公司全部 IT 基础设施，支持 14 个电商网站及公司内部 IT 运维。</li>
+          <li>管理 AWS 和阿里云基础设施、Linux 生产服务器，以及 Nginx、PHP-FPM、MySQL、Redis 和 Magento 2。</li>
+          <li>使用阿里云云效、Git 和 Bash 管理 CI/CD 与部署流程；负责 IAM、VPC、安全组、云成本优化及企业 IT。</li>
+          <li>2025 年 9 月独立负责从 AWS 到阿里云的基础设施迁移，涉及 10 台 ECS，实现多可用区部署，年度云成本降低约 40%。</li>
+          <li>负责 Magento 从 1.9 升级至 2.2，以及从 2.2 升级至 2.4。</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">上海萱姿 / Dface 科技 — <span class="item-role">独立软件开发 / 自主创业</span></div>
+          <div class="item-date">2017 年 11 月至 2020 年 8 月</div>
+        </div>
+        <p class="compact-desc">承接软件开发与技术项目，将客户需求转化为可实施的软件解决方案。</p>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">平安好房 — <span class="item-role">软件工程师</span></div>
+          <div class="item-date">2016 年 4 月至 2017 年 10 月</div>
+        </div>
+        <p class="compact-desc">使用 PHP/Laravel 开发后端服务和 API，维护房源数据系统，完成跨团队接口集成、代码优化和单元测试。</p>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">美美箱（Memebox） — <span class="item-role">软件工程师</span></div>
+          <div class="item-date">2015 年 3 月至 2016 年 4 月</div>
+        </div>
+        <p class="compact-desc">作为中国区首位工程师加入国际团队，协助组建中国技术团队，维护 Magento，开发 Node.js 中间件和 API，并对接 ERP 及海关相关系统。</p>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">Alexander Street Press — <span class="item-role">软件工程师</span></div>
+          <div class="item-date">2013 年 7 月至 2015 年 3 月</div>
+        </div>
+        <p class="compact-desc">维护 Zend Framework/MySQL/Xapian 平台，并参与向 Symfony API、Drupal 前端和 Solr 搜索基础设施迁移数据。</p>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">上海楼下楼电子商务 — <span class="item-role">技术总监</span></div>
+          <div class="item-date">2012 年 12 月至 2013 年 7 月</div>
+        </div>
+        <p class="compact-desc">作为唯一技术人员，维护和二次开发 ECSHOP，负责服务器、备份、前端修改及技术招聘。</p>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">新加坡 Link1 教育 / 长春语言学校 — <span class="item-role">工程部经理</span></div>
+          <div class="item-date">2012 年 3 月至 2012 年 10 月</div>
+        </div>
+        <p class="compact-desc">设计并交付 PHP/MySQL 管理系统，涵盖学员、课程、班级、考试、成绩及财务管理。</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>教育背景</h2>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">新加坡南洋理工大学 — <span class="item-role">材料科学与工程博士</span></div>
+          <div class="item-date">2007 年 8 月至 2011 年 9 月</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">武汉大学 — <span class="item-role">材料物理学学士</span></div>
+          <div class="item-date">2002 年 9 月至 2006 年 6 月</div>
+        </div>
+        <p class="compact-desc">使用 FORTRAN 进行量子力学模拟；曾担任 C 语言课程助教。</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>语言与补充信息</h2>
+      <div class="meta-grid">
+        <div><strong>语言：</strong>中文（母语），英语（工作沟通）</div>
+        <div><strong>求职地点：</strong>新加坡优先，也考虑上海</div>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>

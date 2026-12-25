@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cheng Gong (Alan) - Resume</title>
+  <style>
+    :root {
+      --primary: #1a2b49;
+      --accent: #2563eb;
+      --text: #1f2937;
+      --muted: #4b5563;
+      --border: #e5e7eb;
+      --bg-subtle: #f8fafc;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+      color: var(--text);
+      line-height: 1.5;
+      background-color: #f1f5f9;
+      font-size: 13.5px;
+    }
+
+    .page {
+      max-width: 210mm;
+      margin: 24px auto;
+      background: #ffffff;
+      padding: 16mm 18mm;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    /* Header */
+    header {
+      border-bottom: 2px solid var(--primary);
+      padding-bottom: 12px;
+      margin-bottom: 16px;
+    }
+
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    h1 {
+      font-size: 26px;
+      font-weight: 700;
+      color: var(--primary);
+      letter-spacing: -0.3px;
+    }
+
+    .title {
+      font-size: 14.5px;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .contact-bar {
+      margin-top: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 16px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .contact-bar a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+
+    .contact-bar a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--primary);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 4px;
+      margin-bottom: 9px;
+    }
+
+    p {
+      margin-bottom: 6px;
+    }
+
+    /* Skills Grid */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 155px 1fr;
+      gap: 5px 12px;
+      font-size: 12.8px;
+    }
+
+    .skill-label {
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    /* Experience & Education Items */
+    .item {
+      margin-bottom: 12px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .item:last-child {
+      margin-bottom: 0;
+    }
+
+    .item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .item-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .item-role {
+      font-weight: 600;
+      color: var(--primary);
+    }
+
+    .item-date {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .item-subtitle {
+      font-size: 12px;
+      font-style: italic;
+      color: var(--muted);
+      margin-top: 1px;
+      margin-bottom: 3px;
+    }
+
+    ul {
+      padding-left: 18px;
+      margin-top: 4px;
+    }
+
+    li {
+      margin-bottom: 3px;
+      font-size: 12.8px;
+    }
+
+    .compact-desc {
+      font-size: 12.8px;
+      color: var(--text);
+      margin-top: 2px;
+    }
+
+    /* Two-column footer info */
+    .meta-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px 20px;
+      font-size: 12.6px;
+    }
+
+    .meta-grid strong {
+      color: var(--primary);
+    }
+
+    /* Print button for convenience */
+    .print-bar {
+      max-width: 210mm;
+      margin: 16px auto 0;
+      display: flex;
+      justify-content: flex-end;
+    }
+
+    .btn-print {
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .btn-print:hover {
+      background: var(--accent);
+    }
+
+    /* Print Styles */
+    @page {
+      size: A4;
+      margin: 14mm 16mm;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        font-size: 12.8px;
+      }
+
+      .print-bar {
+        display: none;
+      }
+
+      .page {
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+
+      a {
+        color: var(--muted) !important;
+        text-decoration: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="print-bar">
+    <button class="btn-print" onclick="window.print()">导出 / 打印为 PDF</button>
+  </div>
+
+  <main class="page">
+    <header>
+      <div class="header-top">
+        <h1>Cheng Gong (Alan)</h1>
+        <span class="title">Cloud Infrastructure &amp; DevOps Engineer</span>
+      </div>
+      <div class="contact-bar">
+        <span>Email: gongcheng_ph [at] hotmail [dot] com</span>
+        <span>GitHub: <a href="https://github.com/gongchengra" target="_blank">github.com/gongchengra</a></span>
+        <span>Website: <a href="https://laogongshuo.com" target="_blank">laogongshuo.com</a></span>
+        <span>Location Preference: Singapore; Shanghai also considered</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p>
+        Cloud Infrastructure &amp; DevOps Engineer with hands-on experience building, migrating and operating production infrastructure for e-commerce platforms. Independently responsible for the full IT infrastructure supporting 14 e-commerce websites.
+      </p>
+      <p>
+        Led the September 2025 infrastructure migration from AWS to Alibaba Cloud, covering 10 ECS instances, implementing multi-availability-zone deployment and reducing annual cloud costs from approximately RMB 100,000 to RMB 60,000. Background also includes PHP backend development, Magento platform engineering, system integration and database management.
+      </p>
+    </section>
+
+    <section>
+      <h2>Core Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-label">Cloud</div>
+        <div>AWS (EC2, ELB, RDS, ElastiCache, IAM, VPC, Security Groups); Alibaba Cloud (ECS, SLB, RDS, Redis, OSS, CDN, DNS)</div>
+
+        <div class="skill-label">DevOps / Systems</div>
+        <div>Linux, Nginx, PHP-FPM, Alibaba Cloud Flow (云效), CI/CD, Git, Bash, deployment, monitoring, backup and recovery</div>
+
+        <div class="skill-label">E-commerce / Backend</div>
+        <div>Magento 1.x / 2, PHP, MySQL, Redis, REST APIs, ERP and third-party integrations</div>
+
+        <div class="skill-label">Corporate IT</div>
+        <div>Microsoft 365, corporate email, office networks, user accounts and endpoint devices</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Professional Experience</h2>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">Hotels at Home (Shanghai) Limited Company — <span class="item-role">Cloud Infrastructure &amp; DevOps Engineer</span></div>
+          <div class="item-date">September 2020 – Present</div>
+        </div>
+        <div class="item-subtitle">Part-time project engagement: June 2018 – August 2020</div>
+        <ul>
+          <li>Independently own the company's entire IT infrastructure, supporting 14 e-commerce websites and internal IT operations.</li>
+          <li>Manage AWS and Alibaba Cloud infrastructure, Linux production servers, Nginx, PHP-FPM, MySQL, Redis and Magento 2.</li>
+          <li>Manage CI/CD and deployment workflows using Alibaba Cloud Flow (云效), Git and Bash; handle IAM, VPC, Security Groups, cloud cost optimization and corporate IT.</li>
+          <li>Independently led the September 2025 infrastructure migration from AWS to Alibaba Cloud; 10 ECS instances, multi-AZ deployment, ~40% annual cost reduction.</li>
+          <li>Managed Magento upgrades from 1.9 to 2.2 and from 2.2 to 2.4.</li>
+        </ul>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">Shanghai Xuanzi / Dface Technology — <span class="item-role">Independent Software Consultant / Entrepreneur</span></div>
+          <div class="item-date">November 2017 – August 2020</div>
+        </div>
+        <p class="compact-desc">Undertook software development and technology projects, translating client requirements into practical software solutions.</p>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">Ping An Good House — <span class="item-role">Software Engineer</span></div>
+          <div class="item-date">April 2016 – October 2017</div>
+        </div>
+        <p class="compact-desc">Developed PHP/Laravel backend services and APIs; maintained property data systems; integrated services across teams; optimized code and added unit tests.</p>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">Memebox — <span class="item-role">Software Engineer</span></div>
+          <div class="item-date">March 2015 – April 2016</div>
+        </div>
+        <p class="compact-desc">First China-based engineer in an international team; helped build the China engineering team, maintained Magento, developed Node.js middleware/APIs and integrated ERP/customs services.</p>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">Alexander Street Press — <span class="item-role">Software Engineer</span></div>
+          <div class="item-date">July 2013 – March 2015</div>
+        </div>
+        <p class="compact-desc">Maintained a Zend Framework/MySQL/Xapian platform and contributed to data migration toward a Symfony API, Drupal frontend and Solr search infrastructure.</p>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">Shanghai Louxialou E-commerce — <span class="item-role">Chief Technology Officer</span></div>
+          <div class="item-date">December 2012 – July 2013</div>
+        </div>
+        <p class="compact-desc">Sole technical employee; maintained and customized ECSHOP and handled servers, backups, frontend changes and technical recruitment.</p>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">Singapore Link1 Education / Changchun Language School — <span class="item-role">Engineering Manager</span></div>
+          <div class="item-date">March 2012 – October 2012</div>
+        </div>
+        <p class="compact-desc">Designed and delivered a PHP/MySQL management system for student, course, class, examination, score and financial management.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">Nanyang Technological University, Singapore — <span class="item-role">Ph.D. in Materials Science and Engineering</span></div>
+          <div class="item-date">August 2007 – September 2011</div>
+        </div>
+      </div>
+
+      <div class="item">
+        <div class="item-header">
+          <div class="item-title">Wuhan University, China — <span class="item-role">B.Sc. in Materials Physics</span></div>
+          <div class="item-date">September 2002 – June 2006</div>
+        </div>
+        <p class="compact-desc">FORTRAN-based quantum mechanics simulations; C programming teaching assistant.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Languages &amp; Additional Info</h2>
+      <div class="meta-grid">
+        <div><strong>Languages:</strong> Chinese (Native), English (Working Proficiency)</div>
+        <div><strong>Location Preference:</strong> Singapore; Shanghai also considered</div>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
