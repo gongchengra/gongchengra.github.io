@@ -1,400 +1,248 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>个人简历</title>
-        <link href="css/bootstrap.min.css" rel="stylesheet">
-        <style type="text/css">
-            .lf {font-size:120%;}
-            @media print {
-                body { font-size: 12pt; line-height: 1.5; -webkit-print-color-adjust: exact; }
-                .container { width: 100%; padding: 0; }
-                .row { display: block; }
-                button { display: none; }
-                img { max-width: 100%; height: auto; }
-                hr { margin: 1rem 0; }
-            }
-        </style>
-    </head>
-    <body>
-        <div class="container lf">
-            <div class="row">
-                <div class="col-xs-4 col-md-4"></div>
-                <div class="col-xs-4 col-md-4">
-                    <img class="img-responsive" src="head.jpg" alt="head picture"/>
-                </div>
-                <div class="col-xs-4 col-md-4"></div>
-            </div>
-            <div class="row">
-                <div class="col-xs-6 col-md-6">
-                    <button class="btn btn-primary btn-lg" id="chinese">中文</button>
-                </div>
-                <div class="col-xs-6 col-md-6 text-right">
-                    <button class="btn btn-primary btn-lg" id="english">English</button>
-                </div>
-            </div>
-            <div class="ch">
-                <hr>
-                <h1>联系方式</h1>
-                <ul>
-                    <li>手机：13358092271</li>
-                    <li>Email：gongcheng_ph at hotmail dot com</li>
-                    <li>微信号：gongcheng85</li>
-                </ul>
-                <hr>
-                <h1>个人信息</h1>
-                <ul>
-                    <li>龚成/男/1985</li>
-                    <li>工作年限：2012年至今</li>
-                    <li>Github：<a href="http://github.com/gongchengra" target="_blank">http://github.com/gongchengra</a></li>
-                    <li>个人网站：<a href="http://laogongshuo.com" target="_blank">http://laogongshuo.com</a></li>
-                    <li>期望职位：Go/PHP语言工程师, 软件运维工程师</li>
-                    <li>期望城市：上海</li>
-                </ul>
-                <hr>
-                <h1>教育经历</h1>
-                <p>2007年8月至2011年9月, 就读于<a href="http://www.scbe.ntu.edu.sg/Pages/default.aspx" target="_blank">新加坡南洋理工大学化学与生物工程学院</a>材料专业, 获得博士学位. (读博期间经常用编程方法处理数据, 并且担任一个学期c语言助教. )</p>
-                <p>2002年9月至2006年6月, 就读于<a href="http://physics.whu.edu.cn/" target="_blank">武汉大学物理科学与技术学院</a>材料物理专业, 获得理学学士学位. (本科论文及2006年9月到2007年7月在武汉大学读硕士期间用FORTRAN语言做量子力学模拟计算. )</p>
-                <hr>
-                <h1>工作经历</h1>
-                <h2><a href="https://www.hotelsathome.com.cn/" target="_blank">怡客美舍家居商贸（上海）有限公司</a>(2020年9月至今)</h2>
-                <p>软件运维工程师</p>
-                <h3>项目经历:</h3>
-                <ul>
-                    <li>所用技术: aws ec2, aws elb, aws rds, aws elasticache, magento,  bash, git.</li>
-                    <li>项目描述: 重构万豪商店, 喜来登商店，威斯汀商店等中国网站架构，并负责公司IT运维.</li>
-                    <li>职责:
-                    <ol>
-                        <li>分析旧网站存在的架构问题.</li>
-                        <li>重新设计并部署网站架构，升级软件版本.</li>
-                        <li>迁移备份数据.</li>
-                        <li>公司日常IT运维工作，新员工入职账号设置.</li>
-                    </ol>
-                    </li>
-                </ul>
-                <h2><a href="https://shop112016624.taobao.com/shop/view_shop.htm?shop_id=112016624" target="_blank">上海萱姿商贸有限公司</a>/<a href="http://dface.tech/index.html" target="_blank">杭州小孔成像科技有限公司</a>(2017年11月 ~ 2020年8月)</h2>
-                <p>自主创业, 自由职业者。</p>
-                <h2><a href="http://pingan.com/" target="_blank">平安好房(上海)电子商务有限公司</a> 软件工程师 (2016年4月 ~ 2017年10月)</h2>
-                <p>在平安好房担任软件工程师, 负责好房拓后台开发和房源数据维护。</p>
-                <h3>项目经历:</h3>
-                <h4>项目一: 好房拓后台开发(2016/04-2017/04)</h4>
-                <ul>
-                    <li>所用技术: PHP, MYSQL, laravel, bash, git.</li>
-                    <li>项目描述: 好房拓后台开发.</li>
-                    <li>职责:
-                    <ol>
-                        <li>分析好房拓需求.</li>
-                        <li>根据需求提出方案并且预估开发时间.</li>
-                        <li>开发对应接口并且与测试人员联调.</li>
-                        <li>协助运维上线代码.</li>
-                    </ol>
-                    </li>
-                    <li>离开原因:调入核心房源组.</li>
-                </ul>
-                <h4>项目二: 房源数据维护及系统开发(2017/04-2017/10)</h4>
-                <ul>
-                    <li>所用技术: PHP, MYSQL, laravel, bash, git.</li>
-                    <li>项目描述: 房源数据维护及系统开发.</li>
-                    <li>职责:
-                    <ol>
-                        <li>了解兄弟团队所需接口.</li>
-                        <li>开发接口联调上线.</li>
-                        <li>优化现有代码并且增加单元测试.</li>
-                    </ol>
-                    </li>
-                    <li>离开原因: 创业.</li>
-                </ul>
-                <h2><a href="http://memebox.com/" target="_blank">美美箱有限公司</a> 软件工程师 (2015年3月 ~ 2016年4月)</h2>
-                <p>作为跨国技术团队(韩国,美国,中国)中国首位技术人员, 负责组建中国技术团队, 维护并开发升级公司电商系统.</p>
-                <h3>项目经历:</h3>
-                <h4>项目一: 组建中国技术团队(2015/03-2015/06)</h4>
-                <ul>
-                    <li>项目描述: 招聘组建中国技术团队.</li>
-                    <li>职责:
-                    <ol>
-                        <li>联系猎头招聘技术人员.</li>
-                        <li>面试后端, Android, iOS工程师.</li>
-                        <li>初步筛选公司技术负责人.</li>
-                        <li>与韩国开发人员联系, 帮助新入职工程师构建编程环境.</li>
-                    </ol>
-                    </li>
-                    <li>离开原因: 技术负责人入职, 职责转交给他.</li>
-                </ul>
-                <h4>项目二: 维护并开发升级公司电商系统(2015/03-2016/04)</h4>
-                <ul>
-                    <li>所用技术: PHP, MYSQL, magento, nodejs, bash, git, aws.</li>
-                    <li>项目描述: 维护并开发升级公司电商系统.</li>
-                    <li>职责:
-                    <ol>
-                        <li>熟悉Magento系统的使用和开发.</li>
-                        <li>学习并维护nodejs中间件.</li>
-                        <li>与韩国开发人员对接, 接手中国电商系统的维护开发工作.</li>
-                        <li>协助erp系统及海关系统的对接.</li>
-                        <li>给财务及销售团队挖掘提取数据.</li>
-                    </ol>
-                    </li>
-                    <li>离开原因: 合同结束, 公司搬家, 新地点离家太远.</li>
-                </ul>
-                <h2><a href="http://alexanderstreet.com/" target="_blank">亚历山大斯翠特软件公司</a> 软件工程师 (2013年7月 ~ 2015年3月)</h2>
-                <p>在跨国技术团队(美国,英国,中国)里面负责了公司旧系统的维护(Zend framework + MYSQL + xapian)和向新系统(Symfony for API +  Drupal for UI + solr for DB)的数据迁移. (所用技能:PHP + MYSQL + BASH + XSLT + JAVA + SYMFONY + GIT)</p>
-                <h3>项目经历:</h3>
-                <h4>项目一：旧系统的维护(2013/07-2014/01)</h4>
-                <ul>
-                    <li>所用技术: PHP, MYSQL, xdebug, xapian, bash.</li>
-                    <li>项目描述: 维护旧系统并更新xapian内容.</li>
-                    <li>职责:
-                    <ol>
-                        <li>修复数据和前端的bug.</li>
-                        <li>帮助数据录入组同事批量导数据到mysql.</li>
-                        <li>生成xapian所需的数据来支持全文索引.</li>
-                    </ol>
-                    </li>
-                    <li>离开原因:公司开发新的系统, 我被调到新的开发组.</li>
-                </ul>
-                <h4>项目二：新系统的开发(2014/02-2015/03)</h4>
-                <ul>
-                    <li>所用技术: PHP, MYSQL, xslt, solr, bash, java.</li>
-                    <li>项目描述: 开发新系统并且将数据从旧系统迁移到新系统.</li>
-                    <li>职责:
-                    <ol>
-                        <li>熟悉新系统的架构.</li>
-                        <li>学习xslt编程语言.</li>
-                        <li>用xslt从旧系统中提取数据转换成solr用的xml格式.</li>
-                        <li>提供UI组发布新产品所需要的数据并且定位UI及API中的数据问题.</li>
-                    </ol>
-                    </li>
-                    <li>离开原因:希望有更多的技能提升的机会及更多的薪水.</li>
-                </ul>
-                <h2><a href="http://www.louxia100.com/" target="_blank">上海楼中楼电子商务有限公司</a> 技术总监 (2012年12月 ~ 2013年7月)</h2>
-                <p>作为该公司2012年创立时的唯一技术员工, 我负责了公司全部IT相关的工作, 包括系统的维护, 后端数据备份, 前端UI的开发.(所用技能: PHP + MYSQL + HTML + CSS + JQUERY + SMARTY).</p>
-                <h3>项目经历:</h3>
-                <h4>项目: 系统维护及新功能的开发(2012/12-2013/07)</h4>
-                <ul>
-                    <li>所用技术: PHP, MYSQL, ECSHOP, HTML, CSS, jquery, bash, git.</li>
-                    <li>项目描述: 维护并二次开发ECSHOP系统.</li>
-                    <li>职责:
-                    <ol>
-                        <li>熟悉并二次开发ecshop系统.</li>
-                        <li>维护并定期备份公司服务器的数据和代码.</li>
-                        <li>根据UI设计师的要求修改前端代码.</li>
-                        <li>协助招聘新的开发人员及UI设计师.</li>
-                    </ol>
-                    </li>
-                    <li>离开原因: 个人原因.</li>
-                </ul>
-                <h2>新加坡link1教育有限公司 工程部经理 (2012年3月 ~ 2012年10月)</h2>
-                <p>作为该公司的工程部经理, 我受命负责设计公司的管理系统来改进公司的工作流程提高工作效率. 离开新加坡之前, 我成功的完成了任务. 系统包括学员信息管理, 课程管理, 成绩管理, 班级管理, 考试管理和财务管理等模块.(所用技能: PHP+MYSQL+HTML+CSS+JQUERY)</p>
-                <h3>项目经历:</h3>
-                <h4>项目: 公司管理系统开发(2012/03-2012/10)</h4>
-                <ul>
-                    <li>所用技术: PHP, MYSQL, HTML, CSS, JQUERY.</li>
-                    <li>项目描述: 开发公司管理系统.</li>
-                    <li>职责:
-                    <ol>
-                        <li>调查公司现有的工作流程及存在的问题.</li>
-                        <li>同各部门经理沟通了解新系统的需求.</li>
-                        <li>开发系统的原型.</li>
-                        <li>测试并改进系统.</li>
-                        <li>系统发布并且培训员工使用.</li>
-                    </ol>
-                    </li>
-                    <li>离开原因: 项目结束, 回国发展.</li>
-                </ul>
-                <hr>
-                <h1>致谢</h1>
-                <p>感谢您花时间阅读我的简历, 期待能有机会和您共事. </p>
-            </div>
-            <div class="en">
-                <hr>
-                <h1>Contact</h1>
-                <ul>
-                    <li>Mobile：13358092271</li>
-                    <li>Email：gongcheng_ph at hotmail dot com</li>
-                    <li>WeChat：gongcheng85</li>
-                </ul>
-                <hr>
-                <h1>Personal Information</h1>
-                <ul>
-                    <li>Cheng Gong(Alan)/Male/1985</li>
-                    <li>Work experience：2012 till now</li>
-                    <li>Github：<a href="http://github.com/gongchengra" target="_blank">http://github.com/gongchengra</a></li>
-                    <li>Personal website：<a href="http://laogongshuo.com" target="_blank">http://laogongshuo.com</a></li>
-                    <li>Desired position：Golang/PHP developer, Devops engineer</li>
-                    <li>Expected city：Shanghai</li>
-                </ul>
-                <hr>
-                <h1>Education</h1>
-                <p>2007/08-2011/09, PhD, <a href="http://www.scbe.ntu.edu.sg/Pages/default.aspx" target="_blank">School of Chemical and Biomedical Engineering</a>, Nanyang Technological University, Singapore.(I used a lot of programming skills to analyze data. And I taught the course "C programming" as teaching assistant.)</p>
-                <p>2002/09-2006/07, Bachelor, <a href="http://physics.whu.edu.cn/" target="_blank">School of Physics and Technology</a>, Wuhan University, China.(My bachelor thesis is on quantum mechanics simulation which use FORTRAN programming. And I studied one more year for Master degree in Wuhan University before I went to Singapore, also worked on computational physics.)</p>
-                <hr>
-                <h1>Work Experience:</h1>
-                <h2><a href="https://www.hotelsathome.com.cn/" target="_blank">Hotels at Home (Shanghai) Limited Company</a>(2020/09 ~)</h2>
-                <p>Devops engineer</p>
-                <h3>Project Experience:</h3>
-                <h4>Design and deploy the new architecture of Chinese website(2018/06-)</h4>
-                <ul>
-                    <li>Application Technology: aws ec2, aws elb, aws rds, aws elasticache, magento,  bash, git.</li>
-                    <li>Project Description: Refactored the architecture of shopmarriott.cn, whotelsthestore.cn, sheratonstore.cn and etc, daily IT support.</li>
-                    <li>Responsibilities:
-                    <ol>
-                        <li>Analyze the old architecture of website and find SPOF.</li>
-                        <li>Designed and deployed the new architecture.</li>
-                        <li>Transfered the database from old ec2 instance to aws rds.</li>
-                        <li>IT support, new hire onboarding.</li>
-                    </ol>
-                    </li>
-                </ul>
-                <h2><a href="https://shop112016624.taobao.com/shop/view_shop.htm?shop_id=112016624" target="_blank">Shanghai Xuanzi Limited Company</a>/<a href="http://dface.tech/index.html" target="_blank">dface technology</a>(2017/11 ~ 2020/08)</h2>
-                <p>Start my own business, worked as a freelancer.</p>
-                <h2><a href="http://pingan.com/" target="_blank">pingan.com</a> Software Engineer (2016/04 ~ 2017/10)</h2>
-                <p>Worked as a backend software engineer in a big software engineer team (around 300 engineers) under Ping An Insurance (Group).</p>
-                <h3>Project Experience:</h3>
-                <h4>Project 1: Development of the haofangtuo api(2016/04-2017/04)</h4>
-                <ul>
-                    <li>Application Technology: PHP, MYSQL, laravel, bash, git.</li>
-                    <li>Project Description: Provide api for haofangtuo app.</li>
-                    <li>Responsibilities:
-                    <ol>
-                        <li>Analyze the requests of haofangtuo project.</li>
-                        <li>Propose technical solutions and estimate development time.</li>
-                        <li>Develop the api and test with testing engineers.</li>
-                        <li>Help Operations Engineer with the deployment of api code.</li>
-                    </ol>
-                    </li>
-                    <li>Reason for leaving: Joined the house data management team.</li>
-                </ul>
-                <h4>Project 2: Develop and maintain the house data management system(2017/04-2017/10)</h4>
-                <ul>
-                    <li>Application Technology: PHP, MYSQL, laravel, bash, git.</li>
-                    <li>Project Description: Develop and maintain the house data management system.</li>
-                    <li>Responsibilities:
-                    <ol>
-                        <li>Understand the request from other teams.</li>
-                        <li>Develop the interfaces and test with engineers from other teams.</li>
-                        <li>Optimize the code and write the unit test.</li>
-                    </ol>
-                    </li>
-                    <li>Reason for leaving: Start my own business.</li>
-                </ul>
-                <h2><a href="http://memebox.com/" target="_blank">Memebox.com</a> Software Engineer (2015/03 ~ 2016/04)</h2>
-                <p>Recruit and build Chinese engineering team as the first engineer in Chinese engineering department in a cross-country team(KR, US, CN), maintain and build company's e-commerce system.</p>
-                <h3>Project Experience:</h3>
-                <h4>Project 1: Build Chinese engineering system (2015/03-2015/06)</h4>
-                <ul>
-                    <li>Project Description: Recruit engineers to build Chinese engineering team.</li>
-                    <li>Responsibilities:
-                    <ol>
-                        <li>Contact head-hunters to recruit engineers.</li>
-                        <li>Interview backend, Android, iOS developers.</li>
-                        <li>Interview and recommend CTO to Korean Team.</li>
-                        <li>Contact Korean engineers, set up develop environment for new developers.</li>
-                    </ol>
-                    </li>
-                    <li>Reason for leaving: CTO get aboard, take my responsibilities.</li>
-                </ul>
-                <h4>Project 2: Maintain and develop company's e-commerce system (2015/03-2016/04)</h4>
-                <ul>
-                    <li>Application Technology: PHP, MYSQL, magento, nodejs, bash, git, aws.</li>
-                    <li>Project Description: Maintain and develop company's e-commerce system.</li>
-                    <li>Responsibilities:
-                    <ol>
-                        <li>Get familiar with the use and develop of magento system.</li>
-                        <li>Learn and maintain the nodejs middleware and API code.</li>
-                        <li>Take over the development and maintain work from Korean Team.</li>
-                        <li>Help linking the erp and China customs system to our e-commerce system.</li>
-                        <li>Data mining for financial and marketing team.</li>
-                    </ol>
-                    </li>
-                    <li>Reason for leaving: Work contract ended, and company moved to Yangpu District.</li>
-                </ul>
-                <h2><a href="http://alexanderstreet.com/" target="_blank">Alexander Street Press</a> Software Engineer (2013/07 ~ 2015/03)</h2>
-                <p>Maintain the company website and develop new system in a cross-country team(US, UK, CN) for the company. Transfer the content from old system(Zend framework + MYSQL +xapian) to new system(Symfony for API+ Drupal for UI + solr for DB). (Skills used: PHP + MYSQL + BASH + XSLT + JAVA + SYMFONY + GIT)</p>
-                <h3>Project Experience:</h3>
-                <h4>Project 1: Maintain old system (2013/07-2014/01)</h4>
-                <ul>
-                    <li>Application Technology: PHP, MYSQL, xdebug, xapian, bash.</li>
-                    <li>Project Description: maintain and update content for old system.</li>
-                    <li>Responsibilities:
-                    <ol>
-                        <li>fix bugs on old system, including data issues and ui issues. </li>
-                        <li>assist production team to input data to MYSQL database. </li>
-                        <li>build content for xapian to support full text search.</li>
-                    </ol>
-                    </li>
-                    <li>Reason for leaving: I was transfered to another team.</li>
-                </ul>
-                <h4>Project 2: Develop new system (2014/02-2015/03)</h4>
-                <ul>
-                    <li>Application Technology: PHP, MYSQL, xslt, solr, bash, java.</li>
-                    <li>Project Description: develop new system and transfer all contents in old system to new system.</li>
-                    <li>Responsibilities:
-                    <ol>
-                        <li>get familiar with the framework of the new system.</li>
-                        <li>learn the new programming language xslt and develop new features using xslt.</li>
-                        <li>fetch content from old system and transform to digestible xml content for solr using xslt. </li>
-                        <li>understand the solr system to provide data and debug data issue to assist the UI team's work on release new products.</li>
-                    </ol>
-                    </li>
-                    <li>Reason for leaving: I want to learn something new and enhance my programming skills, also I want to get higher salary.</li>
-                </ul>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b2d">
+  <meta name="description" content="Cheng Gong — Cloud Infrastructure & DevOps Engineer. AWS, Alibaba Cloud, Linux, CI/CD and Magento e-commerce infrastructure.">
+  <title>Cheng Gong | Cloud Infrastructure & DevOps Engineer</title>
+  <style>
+    :root{--ink:#172338;--muted:#617086;--navy:#101b2d;--blue:#315fbd;--line:#e2e8f0;--paper:#fff;--wash:#f5f7fb;--green:#19765a;--max:1080px}
+    *{box-sizing:border-box} html{scroll-behavior:smooth;scroll-padding-top:84px}
+    body{margin:0;background:var(--wash);color:var(--ink);font:16px/1.68 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",Arial,sans-serif}
+    a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+    .topbar{position:sticky;top:0;z-index:10;background:rgba(16,27,45,.96);backdrop-filter:blur(12px);color:#fff}
+    .nav{max-width:var(--max);margin:auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{font-weight:750;letter-spacing:.02em;color:#fff;white-space:nowrap}.navlinks{display:flex;align-items:center;gap:20px}
+    .navlinks a{color:#dce5f4;font-size:14px}.actions{display:flex;gap:8px;align-items:center}
+    button,.btn{border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;padding:8px 13px;border-radius:8px;font:inherit;font-size:13px;cursor:pointer}
+    button[aria-pressed="true"]{background:#fff;color:var(--navy);border-color:#fff;font-weight:700}
+    .btn.primary{background:#fff;color:var(--navy);border-color:#fff;font-weight:700}.btn.secondary{border-color:#9eacc2;color:#fff}
+    .wrap{max-width:var(--max);margin:auto;padding:34px 24px 70px}
+    .hero{background:linear-gradient(125deg,#101b2d 0%,#1d3659 68%,#244a75 100%);color:#fff;border-radius:22px;padding:clamp(28px,6vw,64px);position:relative;overflow:hidden}
+    .hero:after{content:"";position:absolute;width:360px;height:360px;border:1px solid rgba(255,255,255,.12);border-radius:50%;right:-110px;top:-140px;box-shadow:0 0 0 38px rgba(255,255,255,.025),0 0 0 78px rgba(255,255,255,.02)}
+    .eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#b8c9e2;font-weight:700}
+    h1{font-size:clamp(36px,6vw,62px);line-height:1.08;letter-spacing:-.045em;margin:12px 0}
+    .role{font-size:clamp(18px,2.6vw,25px);color:#dce8fa;font-weight:550;margin:0 0 22px}
+    .intro{max-width:760px;color:#e1e9f5;font-size:17px}
+    .hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+    .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:25px}.tag{font-size:12px;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:5px 11px;color:#e5edf8}
+    .section{margin-top:34px;background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:clamp(22px,4vw,36px);box-shadow:0 8px 30px rgba(20,37,62,.035)}
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:22px}
+    h2{font-size:24px;line-height:1.25;margin:0;letter-spacing:-.025em}.section-kicker{color:var(--muted);font-size:13px}
+    .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+    .stat{padding:18px;background:var(--wash);border:1px solid var(--line);border-radius:13px}
+    .stat strong{display:block;font-size:32px;line-height:1.2;letter-spacing:-.04em;color:var(--navy)}
+    .stat span{font-size:13px;color:var(--muted)}
+    .project{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:start}
+    .project h3{margin:0 0 5px;font-size:19px}.project .date{font-size:13px;color:var(--muted);white-space:nowrap}
+    .project p{margin:10px 0;color:var(--muted)}
+    .pillrow{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}.pill{font-size:12px;background:#edf2fa;color:#29446d;padding:4px 9px;border-radius:999px}
+    .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .skill{border:1px solid var(--line);border-radius:13px;padding:18px}.skill h3{font-size:16px;margin:0 0 8px}.skill p{font-size:14px;color:var(--muted);margin:0}
+    .timeline{display:grid;gap:0}.job{position:relative;padding:0 0 25px 24px;border-left:2px solid var(--line);margin-left:8px}.job:last-child{padding-bottom:0;border-left-color:transparent}
+    .job:before{content:"";position:absolute;left:-7px;top:5px;width:12px;height:12px;background:var(--blue);border:3px solid #e9effa;border-radius:50%}
+    .jobtop{display:flex;justify-content:space-between;gap:16px;align-items:baseline}.job h3{font-size:18px;margin:0}.job .period{color:var(--muted);font-size:13px;white-space:nowrap}
+    .job .title{font-weight:650;color:#40516a;margin:3px 0 8px}.job p{margin:6px 0;color:var(--muted);font-size:14px}
+    ul.clean{padding-left:19px;margin:8px 0 0}ul.clean li{margin:4px 0;font-size:14px}
+    .edu{display:grid;grid-template-columns:1fr 1fr;gap:14px}.eduitem{padding:18px;border:1px solid var(--line);border-radius:13px}.eduitem h3{margin:0;font-size:16px}.eduitem p{margin:5px 0 0;color:var(--muted);font-size:14px}
+    .contact{display:flex;flex-wrap:wrap;gap:12px 22px}.contact a,.contact span{font-size:14px}
+    footer{text-align:center;color:var(--muted);font-size:12px;padding:28px 12px 4px}
+    [hidden]{display:none!important}
+    @media(max-width:760px){.nav{flex-wrap:wrap;padding:11px 16px}.navlinks{order:3;width:100%;overflow:auto;gap:16px}.navlinks a{white-space:nowrap}.wrap{padding:18px 14px 44px}.hero{border-radius:16px}.stats{grid-template-columns:repeat(2,1fr)}.grid2,.edu{grid-template-columns:1fr}.project{grid-template-columns:1fr}.project .date{white-space:normal}.jobtop{display:block}.job .period{display:block;margin-top:3px}.section{border-radius:14px}}
+    @media(max-width:390px){.actions{width:100%;justify-content:flex-end}.brand{font-size:14px}.stats{gap:8px}.stat{padding:13px}.stat strong{font-size:27px}}
+    @media print{body{background:#fff;font-size:10.5pt}.topbar,.hero-actions,footer{display:none!important}.wrap{max-width:none;padding:0}.hero,.section{box-shadow:none;border:0;border-radius:0;padding:12pt 0;margin:0}.hero{background:#fff;color:#172338}.hero .eyebrow,.hero .role,.hero .intro,.hero .tag{color:#172338}.hero:after{display:none}a{color:#172338}.section{border-top:1px solid #ddd}.stats{grid-template-columns:repeat(4,1fr)}.job{break-inside:avoid}.skill,.eduitem,.stat{break-inside:avoid}}
+  </style>
+</head>
+<body>
+<header class="topbar">
+  <nav class="nav" aria-label="Main navigation">
+    <a class="brand" href="#">CHENG GONG <span style="font-weight:400;color:#b8c9e2">/ ALAN</span></a>
+    <div class="navlinks">
+      <a href="#expertise" data-i18n="navExpertise">Expertise</a><a href="#work" data-i18n="navWork">Experience</a><a href="#education" data-i18n="navEducation">Education</a><a href="#contact" data-i18n="navContact">Contact</a>
+    </div>
+    <div class="actions">
+      <button id="lang-en" type="button" aria-pressed="true">EN</button>
+      <button id="lang-zh" type="button" aria-pressed="false">中文</button>
+    </div>
+  </nav>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div class="eyebrow" data-i18n="eyebrow">CLOUD INFRASTRUCTURE · DEVOPS · E-COMMERCE</div>
+    <h1>Cheng Gong <span style="color:#9fb9df">(Alan)</span></h1>
+    <p class="role" data-i18n="role">Cloud Infrastructure &amp; DevOps Engineer</p>
+    <p class="intro" data-i18n="intro">I build, migrate, and operate production infrastructure for e-commerce platforms. I currently independently manage the full IT infrastructure supporting 14 e-commerce websites, across cloud platforms, Linux, networking, databases, CI/CD, security, and corporate IT.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="resume-en.pdf" download data-i18n="downloadEn">Download English CV</a>
+      <a class="btn secondary" href="resume-zh.pdf" download data-i18n="downloadZh">下载中文简历</a>
+      <a class="btn secondary" href="https://github.com/gongchengra" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+    <div class="tags"><span class="tag" data-i18n="location">Singapore preferred · Shanghai considered</span><span class="tag">AWS · Alibaba Cloud</span><span class="tag">Linux · Magento · CI/CD</span></div>
+  </section>
 
-                <h2><a href="http://www.louxia100.com/" target="_blank">www.louxia100.com</a> CTO (2012/12 ~ 2013/07)</h2>
-                <p>Since this is a small company founded in 2012, I was the only software engineer, I need to handle all the IT works, including maintains the system, develop new features, backup database, change the UI according to designers' design.(Skills used: PHP + MYSQL + HTML + CSS + JQUERY + SMARTY).</p>
-                <h3>Project Experience:</h3>
-                <h4>Project: Maintain old system and develop new features (2012/12-2013/07)</h4>
-                <ul>
-                    <li>Application Technology: PHP, MYSQL, ECSHOP, HTML, CSS, jquery, bash, git.</li>
-                    <li>Project Description: maintain and customize the ECSHOP system.</li>
-                    <li>Responsibilities:
-                    <ol>
-                        <li>get familiar with the company's ecommerce system to customize the system.</li>
-                        <li>maintain the system server as system administrator and backup system.</li>
-                        <li>change UI code for website according to designers' design.</li>
-                        <li>recruit new developers and designers.</li>
-                    </ol>
-                    </li>
-                    <li>Reason for leaving: Personal reason.</li>
-                </ul>
+  <section class="section" aria-labelledby="impact-title">
+    <div class="section-head"><h2 id="impact-title" data-i18n="impactTitle">Selected Impact</h2><span class="section-kicker" data-i18n="impactSub">Infrastructure ownership &amp; measurable outcomes</span></div>
+    <div class="stats">
+      <div class="stat"><strong>14</strong><span data-i18n="statSites">e-commerce websites</span></div>
+      <div class="stat"><strong>10</strong><span data-i18n="statServers">Alibaba Cloud ECS instances</span></div>
+      <div class="stat"><strong>40%</strong><span data-i18n="statCost">annual cloud cost reduction</span></div>
+      <div class="stat"><strong>2</strong><span data-i18n="statUpgrades">major Magento upgrade stages</span></div>
+    </div>
+  </section>
 
-                <h2><a href="http://changchun.edu.sg/index2.html" target="_blank">Singapore Changchun Language School</a> Engineering Manager (2012/03 ~ 2012/10)</h2>
-                <p>I worked in this small education company as engineering manager. I was employed to design the management system from scratch. I finished the system before I leave Singapore. The system includes student information management module, course management module, score management module, class management module, exam management and financial management module.(Skills used: PHP + MYSQL + HTML + CSS + JQUERY)</p>
-                <h3>Project Experience:</h3>
-                <h4>Project: Develop the management system (2012/03-2012/10)</h4>
-                <ul>
-                    <li>Application Technology: PHP, MYSQL, HTML, CSS, JQUERY.</li>
-                    <li>Project Description: develop management system.</li>
-                    <li>Responsibilities:
-                    <ol>
-                        <li>investigate the old procedure of their management work.</li>
-                        <li>work with managers in other department to analyse the requirement of the new system.</li>
-                        <li>design the prototype of the new management system.</li>
-                        <li>test and improve the system.</li>
-                        <li>deploy the new system and training on the use of the system.</li>
-                    </ol>
-                    </li>
-                    <li>Reason for leaving: The project was finished and I went back China.</li>
-                </ul>
-                <hr>
-                <h1>Acknowledgement</h1>
-                <p>Thank you for taking the time to read my resume, looking forward to the opportunity to work with you.</p>
-            </div>
-        </div>
+  <section class="section" id="featured">
+    <div class="section-head"><h2 data-i18n="featuredTitle">Featured Project</h2><span class="section-kicker">September 2025</span></div>
+    <div class="project">
+      <div><h3 data-i18n="projectTitle">AWS to Alibaba Cloud Infrastructure Migration</h3>
+        <p data-i18n="projectDesc">Independently led the infrastructure migration for 14 e-commerce websites, covering 10 ECS instances. Implemented multi-availability-zone deployment and reduced annual infrastructure costs from approximately RMB 100,000 to RMB 60,000.</p>
+        <div class="pillrow"><span class="pill">AWS</span><span class="pill">Alibaba Cloud</span><span class="pill">ECS / SLB / RDS</span><span class="pill">Redis / OSS / CDN / DNS</span><span class="pill" data-i18n="multiAz">Multi-AZ</span></div>
+      </div>
+      <div class="date" data-i18n="projectOutcome">~40% lower annual cost</div>
+    </div>
+  </section>
 
-        <script src="js/jquery.min.js"></script>
-        <script src="js/bootstrap.min.js"></script>
-        <script>
-            $(function() {
-                $("#chinese").click(function(){
-                    $(".ch").show();
-                    $(".en").hide();
-                });
-                $("#english").click(function(){
-                    $(".en").show();
-                    $(".ch").hide();
-                });
-            });
-        </script>
-    </body>
+  <section class="section" id="expertise">
+    <div class="section-head"><h2 data-i18n="expertiseTitle">Technical Expertise</h2><span class="section-kicker" data-i18n="expertiseSub">Hands-on production responsibilities</span></div>
+    <div class="grid2">
+      <article class="skill"><h3 data-i18n="cloudTitle">Cloud Infrastructure</h3><p>AWS EC2, ELB, RDS, ElastiCache, IAM, VPC, Security Groups; Alibaba Cloud ECS, SLB, RDS, Redis, OSS, CDN, DNS; cloud migration, multi-AZ architecture, cost optimization and access control.</p></article>
+      <article class="skill"><h3 data-i18n="devopsTitle">DevOps &amp; Systems</h3><p>Linux, Nginx, PHP-FPM, CI/CD with Alibaba Cloud Flow (云效), Git and Bash scripting, deployment and release management, monitoring, troubleshooting, backup and recovery.</p></article>
+      <article class="skill"><h3 data-i18n="commerceTitle">E-commerce &amp; Backend</h3><p>Magento 1.x / 2, PHP, MySQL, Redis, REST APIs, e-commerce platform operations, ERP and third-party integrations.</p></article>
+      <article class="skill"><h3 data-i18n="corpTitle">Corporate IT</h3><p>Microsoft 365, corporate email, office networks, user accounts, access permissions and end-user devices.</p></article>
+    </div>
+  </section>
+
+  <section class="section" id="work">
+    <div class="section-head"><h2 data-i18n="workTitle">Professional Experience</h2><span class="section-kicker" data-i18n="workSub">2012 — Present</span></div>
+    <div class="timeline">
+      <article class="job">
+        <div class="jobtop"><h3>Hotels at Home (Shanghai) Limited Company</h3><span class="period" data-i18n="currentPeriod">September 2020 – Present</span></div>
+        <div class="title" data-i18n="currentRole">Cloud Infrastructure &amp; DevOps Engineer</div>
+        <p data-i18n="parttime">Part-time project engagement: June 2018 – August 2020.</p>
+        <ul class="clean" data-i18n-list="currentBullets">
+          <li>Independently own the company's entire IT infrastructure, supporting 14 e-commerce websites and internal IT operations.</li>
+          <li>Manage AWS and Alibaba Cloud infrastructure, including compute, load balancing, databases, cache, storage, CDN, DNS, networking and access control.</li>
+          <li>Administer Linux production environments running Nginx, PHP-FPM, MySQL, Redis and Magento 2.</li>
+          <li>Manage CI/CD and deployment workflows using Alibaba Cloud Flow (云效), Git and Bash scripts.</li>
+          <li>Manage IAM, VPC, Security Groups, infrastructure security, cloud resource utilization and cost optimization.</li>
+          <li>Administer Microsoft 365, corporate email, office networks, user accounts and endpoint devices.</li>
+          <li>Led the September 2025 infrastructure migration from AWS to Alibaba Cloud; implemented multi-AZ deployment and reduced annual cloud costs by approximately 40%.</li>
+          <li>Managed Magento upgrades from 1.9 to 2.2 and from 2.2 to 2.4.</li>
+        </ul>
+        <div class="pillrow"><span class="pill">AWS</span><span class="pill">Alibaba Cloud</span><span class="pill">Linux</span><span class="pill">Nginx</span><span class="pill">PHP-FPM</span><span class="pill">MySQL</span><span class="pill">Redis</span><span class="pill">Magento 2</span><span class="pill">云效</span><span class="pill">Git</span><span class="pill">Bash</span></div>
+      </article>
+      <article class="job">
+        <div class="jobtop"><h3 data-i18n="independentCompany">Shanghai Xuanzi / Dface Technology</h3><span class="period">November 2017 – August 2020</span></div>
+        <div class="title" data-i18n="independentRole">Independent Software Consultant / Entrepreneur</div>
+        <p data-i18n="independentDesc">Undertook software development and technology projects, translating client requirements into practical software solutions.</p>
+      </article>
+      <article class="job">
+        <div class="jobtop"><h3>Ping An Good House</h3><span class="period">April 2016 – October 2017</span></div>
+        <div class="title" data-i18n="backendRole">Software Engineer</div>
+        <p data-i18n="pinganDesc">Developed PHP/Laravel backend services and APIs, maintained property data systems, integrated services across teams, and improved code quality through optimization and unit testing.</p>
+        <div class="pillrow"><span class="pill">PHP</span><span class="pill">Laravel</span><span class="pill">MySQL</span><span class="pill">Bash</span><span class="pill">Git</span></div>
+      </article>
+      <article class="job">
+        <div class="jobtop"><h3>Memebox</h3><span class="period">March 2015 – April 2016</span></div>
+        <div class="title" data-i18n="backendRole">Software Engineer</div>
+        <p data-i18n="memeboxDesc">Joined as the first China-based engineer in a cross-country team; helped build the China engineering team, maintained Magento, developed Node.js middleware and APIs, and integrated ERP and customs-related services.</p>
+        <div class="pillrow"><span class="pill">PHP</span><span class="pill">Magento</span><span class="pill">Node.js</span><span class="pill">MySQL</span><span class="pill">AWS</span></div>
+      </article>
+      <article class="job">
+        <div class="jobtop"><h3>Alexander Street Press</h3><span class="period">July 2013 – March 2015</span></div>
+        <div class="title" data-i18n="backendRole">Software Engineer</div>
+        <p data-i18n="alexDesc">Maintained a Zend Framework/MySQL/Xapian platform and contributed to data migration toward a Symfony API, Drupal frontend and Solr search infrastructure in an international team.</p>
+        <div class="pillrow"><span class="pill">PHP</span><span class="pill">Symfony</span><span class="pill">Drupal</span><span class="pill">Solr</span><span class="pill">Xapian</span><span class="pill">XSLT</span><span class="pill">Java</span></div>
+      </article>
+      <article class="job">
+        <div class="jobtop"><h3>Shanghai Louxialou E-commerce</h3><span class="period">December 2012 – July 2013</span></div>
+        <div class="title" data-i18n="ctoRole">Chief Technology Officer</div>
+        <p data-i18n="louxiaDesc">As the sole technical employee, maintained and customized the ECSHOP platform and handled servers, backups, frontend changes and technical recruitment.</p>
+        <div class="pillrow"><span class="pill">PHP</span><span class="pill">MySQL</span><span class="pill">ECSHOP</span><span class="pill">jQuery</span><span class="pill">Smarty</span></div>
+      </article>
+      <article class="job">
+        <div class="jobtop"><h3>Singapore Link1 Education / Changchun Language School</h3><span class="period">March 2012 – October 2012</span></div>
+        <div class="title" data-i18n="engineeringManager">Engineering Manager</div>
+        <p data-i18n="schoolDesc">Designed and delivered a PHP/MySQL management system covering student records, courses, classes, examinations, scores and financial management; handled requirements, prototyping, deployment and staff training.</p>
+        <div class="pillrow"><span class="pill">PHP</span><span class="pill">MySQL</span><span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">jQuery</span></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="education">
+    <div class="section-head"><h2 data-i18n="educationTitle">Education</h2><span class="section-kicker" data-i18n="educationSub">Research and computational background</span></div>
+    <div class="edu">
+      <article class="eduitem"><h3>Nanyang Technological University, Singapore</h3><p data-i18n="phd">Ph.D. in Materials Science and Engineering<br>School of Chemical and Biomedical Engineering<br>August 2007 – September 2011</p></article>
+      <article class="eduitem"><h3>Wuhan University, China</h3><p data-i18n="bachelor">B.Sc. in Materials Physics<br>September 2002 – June 2006<br>FORTRAN-based quantum mechanics simulations; C programming teaching assistant.</p></article>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <div class="section-head"><h2 data-i18n="contactTitle">Contact &amp; Links</h2><span class="section-kicker" data-i18n="contactSub">Professional profile</span></div>
+    <div class="contact">
+      <span>Email: gongcheng_ph [at] hotmail [dot] com</span>
+      <a href="https://github.com/gongchengra" target="_blank" rel="noopener">GitHub ↗</a>
+      <a href="https://laogongshuo.com" target="_blank" rel="noopener">Personal Website ↗</a>
+      <span data-i18n="languages">Languages: Chinese (Native), English (Working Proficiency)</span>
+      <span data-i18n="locationText">Location preference: Singapore; Shanghai also considered</span>
+    </div>
+  </section>
+  <footer>© <span id="year"></span> Cheng Gong. <span data-i18n="footer">Professional profile and résumé.</span></footer>
+</main>
+<script>
+const translations = {
+  en: {
+    navExpertise:"Expertise",navWork:"Experience",navEducation:"Education",navContact:"Contact",
+    eyebrow:"CLOUD INFRASTRUCTURE · DEVOPS · E-COMMERCE",role:"Cloud Infrastructure & DevOps Engineer",
+    intro:"I build, migrate, and operate production infrastructure for e-commerce platforms. I currently independently manage the full IT infrastructure supporting 14 e-commerce websites, across cloud platforms, Linux, networking, databases, CI/CD, security, and corporate IT.",
+    downloadEn:"Download English CV",downloadZh:"下载中文简历",location:"Singapore preferred · Shanghai considered",
+    impactTitle:"Selected Impact",impactSub:"Infrastructure ownership & measurable outcomes",statSites:"e-commerce websites",statServers:"Alibaba Cloud ECS instances",statCost:"annual cloud cost reduction",statUpgrades:"major Magento upgrade stages",
+    featuredTitle:"Featured Project",projectTitle:"AWS to Alibaba Cloud Infrastructure Migration",projectDesc:"Independently led the infrastructure migration for 14 e-commerce websites, covering 10 ECS instances. Implemented multi-availability-zone deployment and reduced annual infrastructure costs from approximately RMB 100,000 to RMB 60,000.",multiAz:"Multi-AZ",projectOutcome:"~40% lower annual cost",
+    expertiseTitle:"Technical Expertise",expertiseSub:"Hands-on production responsibilities",cloudTitle:"Cloud Infrastructure",devopsTitle:"DevOps & Systems",commerceTitle:"E-commerce & Backend",corpTitle:"Corporate IT",
+    workTitle:"Professional Experience",workSub:"2012 — Present",currentPeriod:"September 2020 – Present",currentRole:"Cloud Infrastructure & DevOps Engineer",parttime:"Part-time project engagement: June 2018 – August 2020.",
+    currentBullets:["Independently own the company's entire IT infrastructure, supporting 14 e-commerce websites and internal IT operations.","Manage AWS and Alibaba Cloud infrastructure, including compute, load balancing, databases, cache, storage, CDN, DNS, networking and access control.","Administer Linux production environments running Nginx, PHP-FPM, MySQL, Redis and Magento 2.","Manage CI/CD and deployment workflows using Alibaba Cloud Flow (云效), Git and Bash scripts.","Manage IAM, VPC, Security Groups, infrastructure security, cloud resource utilization and cost optimization.","Administer Microsoft 365, corporate email, office networks, user accounts and endpoint devices.","Led the September 2025 infrastructure migration from AWS to Alibaba Cloud; implemented multi-AZ deployment and reduced annual cloud costs by approximately 40%.","Managed Magento upgrades from 1.9 to 2.2 and from 2.2 to 2.4."],
+    independentCompany:"Shanghai Xuanzi / Dface Technology",independentRole:"Independent Software Consultant / Entrepreneur",independentDesc:"Undertook software development and technology projects, translating client requirements into practical software solutions.",
+    backendRole:"Software Engineer",pinganDesc:"Developed PHP/Laravel backend services and APIs, maintained property data systems, integrated services across teams, and improved code quality through optimization and unit testing.",
+    memeboxDesc:"Joined as the first China-based engineer in a cross-country team; helped build the China engineering team, maintained Magento, developed Node.js middleware and APIs, and integrated ERP and customs-related services.",
+    alexDesc:"Maintained a Zend Framework/MySQL/Xapian platform and contributed to data migration toward a Symfony API, Drupal frontend and Solr search infrastructure in an international team.",
+    ctoRole:"Chief Technology Officer",louxiaDesc:"As the sole technical employee, maintained and customized the ECSHOP platform and handled servers, backups, frontend changes and technical recruitment.",
+    engineeringManager:"Engineering Manager",schoolDesc:"Designed and delivered a PHP/MySQL management system covering student records, courses, classes, examinations, scores and financial management; handled requirements, prototyping, deployment and staff training.",
+    educationTitle:"Education",educationSub:"Research and computational background",phd:"Ph.D. in Materials Science and Engineering<br>School of Chemical and Biomedical Engineering<br>August 2007 – September 2011",bachelor:"B.Sc. in Materials Physics<br>September 2002 – June 2006<br>FORTRAN-based quantum mechanics simulations; C programming teaching assistant.",
+    contactTitle:"Contact & Links",contactSub:"Professional profile",languages:"Languages: Chinese (Native), English (Working Proficiency)",locationText:"Location preference: Singapore; Shanghai also considered",footer:"Professional profile and résumé."
+  },
+  zh: {
+    navExpertise:"技术能力",navWork:"工作经历",navEducation:"教育背景",navContact:"联系方式",
+    eyebrow:"云基础设施 · DEVOPS · 电商平台",role:"云基础设施与 DevOps 工程师",
+    intro:"专注于电商平台生产基础设施的建设、迁移与运维。目前独立负责支持 14 个电商网站的全部 IT 基础设施，工作范围涵盖云平台、Linux、网络、数据库、CI/CD、系统安全及企业 IT。",
+    downloadEn:"Download English CV",downloadZh:"下载中文简历",location:"新加坡优先 · 也考虑上海",
+    impactTitle:"关键成果",impactSub:"基础设施责任范围与可量化成果",statSites:"个电商网站",statServers:"台阿里云 ECS 服务器",statCost:"年度云成本降幅",statUpgrades:"个 Magento 主要升级阶段",
+    featuredTitle:"代表项目",projectTitle:"从 AWS 迁移至阿里云的基础设施项目",projectDesc:"独立负责支持 14 个电商网站的基础设施迁移，涉及 10 台 ECS 服务器。实现多可用区部署，并将年度基础设施费用从约 10 万元降低至约 6 万元。",multiAz:"多可用区部署",projectOutcome:"年度费用降低约 40%",
+    expertiseTitle:"核心技术能力",expertiseSub:"实际生产环境中的技术职责",cloudTitle:"云基础设施",devopsTitle:"DevOps 与系统运维",commerceTitle:"电商平台与后端开发",corpTitle:"企业 IT 管理",
+    workTitle:"工作经历",workSub:"2012 年至今",currentPeriod:"2020 年 9 月 – 至今",currentRole:"云基础设施与 DevOps 工程师",parttime:"此前于 2018 年 6 月至 2020 年 8 月以兼职形式参与公司项目。",
+    currentBullets:["独立负责公司全部 IT 基础设施，支持 14 个电商网站及公司内部 IT 运维。","管理 AWS 和阿里云基础设施，包括计算、负载均衡、数据库、缓存、存储、CDN、DNS、网络及访问控制。","管理运行 Nginx、PHP-FPM、MySQL、Redis 和 Magento 2 的 Linux 生产环境。","使用阿里云云效、Git 和 Bash 脚本管理 CI/CD 与应用部署流程。","负责 IAM、VPC、Security Groups、基础设施安全、云资源使用及成本优化。","管理 Microsoft 365、公司邮箱、办公网络、用户账号及终端设备。","2025 年 9 月独立负责从 AWS 到阿里云的基础设施迁移，实现多可用区部署，年度云成本降低约 40%。","负责 Magento 从 1.9 到 2.2、再从 2.2 到 2.4 的版本升级。"],
+    independentCompany:"上海萱姿 / Dface 科技",independentRole:"独立软件顾问 / 自主创业",independentDesc:"承接软件开发与技术项目，将客户业务需求转化为可实施的软件解决方案。",
+    backendRole:"软件工程师",pinganDesc:"使用 PHP/Laravel 开发后端服务和 API，维护房源数据系统，完成跨团队接口集成，并通过代码优化和单元测试改善代码质量。",
+    memeboxDesc:"作为跨国团队首位中国区工程师加入，协助组建中国技术团队，维护 Magento，开发 Node.js 中间件和 API，并对接 ERP 及海关相关系统。",
+    alexDesc:"维护基于 Zend Framework、MySQL 和 Xapian 的平台，并参与向 Symfony API、Drupal 前端和 Solr 搜索基础设施迁移数据的工作。",
+    ctoRole:"首席技术官",louxiaDesc:"作为唯一技术人员，负责 ECSHOP 平台维护与二次开发，以及服务器、备份、前端修改和技术招聘。",
+    engineeringManager:"工程部经理",schoolDesc:"设计并交付 PHP/MySQL 管理系统，涵盖学员、课程、班级、考试、成绩和财务管理；负责需求分析、原型、部署及员工培训。",
+    educationTitle:"教育背景",educationSub:"科研与计算背景",phd:"材料科学与工程博士<br>化学与生物医学工程学院<br>2007 年 8 月 – 2011 年 9 月",bachelor:"材料物理学学士<br>2002 年 9 月 – 2006 年 6 月<br>使用 FORTRAN 进行量子力学模拟；曾担任 C 语言课程助教。",
+    contactTitle:"联系方式与相关链接",contactSub:"职业信息",languages:"语言：中文（母语），英语（工作沟通）",locationText:"求职地点：新加坡优先，也考虑上海",footer:"个人职业主页与简历。"
+  }
+};
+function setLanguage(lang){
+  const dict=translations[lang]||translations.en;
+  document.documentElement.lang=lang==="zh"?"zh-CN":"en";
+  document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.dataset.i18n;if(dict[k]!==undefined)el.textContent=dict[k]});
+  document.querySelectorAll("[data-i18n-list]").forEach(el=>{const k=el.dataset.i18nList;if(Array.isArray(dict[k])){el.replaceChildren(...dict[k].map(t=>{const li=document.createElement("li");li.textContent=t;return li}))}});
+  document.getElementById("lang-en").setAttribute("aria-pressed",String(lang==="en"));
+  document.getElementById("lang-zh").setAttribute("aria-pressed",String(lang==="zh"));
+  try{localStorage.setItem("resume-language",lang)}catch(e){}
+}
+document.getElementById("lang-en").addEventListener("click",()=>setLanguage("en"));
+document.getElementById("lang-zh").addEventListener("click",()=>setLanguage("zh"));
+let initial="en";try{initial=localStorage.getItem("resume-language")||((navigator.language||"").toLowerCase().startsWith("zh")?"zh":"en")}catch(e){}
+setLanguage(initial);document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
 </html>
